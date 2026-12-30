@@ -16,6 +16,22 @@ function Bamboo({ className = '' }: { className?: string }) {
   </svg>
 }
 
+function MountainLandscape() {
+  return <svg className="mountain-landscape" viewBox="0 0 500 460" preserveAspectRatio="xMidYMax slice" fill="none" aria-hidden="true">
+    <path d="M0 310 57 257 98 275 171 170 229 245 269 207 355 302 403 250 500 320V460H0Z" fill="#83b7a4" fillOpacity=".38"/>
+    <path d="M0 355 83 283 130 315 208 226 273 317 323 276 396 335 444 295 500 340V460H0Z" fill="#579d89" fillOpacity=".32"/>
+    <path d="m0 391 92-58 52 24 68-58 60 56 48-31 80 46 56-30 44 31v89H0Z" fill="#428874" fillOpacity=".28"/>
+    <g stroke="#e9f4e7" strokeLinecap="round" opacity=".8">
+      <path d="M34 337c56-11 78 9 135 0s71-4 107 1M154 363c46-8 71 8 116 0s82-5 126 2M29 400c44-8 68 5 103 0m167 5c39-7 72 5 119-1" strokeWidth="3"/>
+      <path d="M77 349h56m150 33h78M68 416h110" strokeWidth="1.5"/>
+    </g>
+    <g stroke="#447f70" strokeOpacity=".36" strokeLinecap="round">
+      <path d="m138 240 33-46 22 29m-4 39 19-23 23 30M44 300l14-13 17 7"/>
+      <path d="M227 104c8-7 15-7 23 0m0 0c8-7 15-7 23 0"/>
+    </g>
+  </svg>
+}
+
 function Seal({ children }: { children: React.ReactNode }) {
   return <span className="seal" aria-hidden="true">{children}</span>
 }
@@ -141,7 +157,7 @@ function App() {
           <div className="hero-action"><button className="primary-button" onClick={start}>{todayEntry ? '重新觉察今日' : '开始今日修习'} <ArrowRight size={17}/></button><span>约需 1 分钟</span></div>
           <div className="hero-quote"><span>“</span><p>不问昨日，不惧明日。<br/>此刻，便是最好的开始。</p></div>
         </div>
-        <div className="hero-art" aria-hidden="true"><div className="art-frame"><div className="art-sun"/><div className="art-mountain mountain-one"/><div className="art-mountain mountain-two"/><Bamboo className="bamboo"/><div className="art-poem">竹影清浅<br/>心自从容</div><div className="art-stamp">竹<br/>间</div><span className="art-caption">A QUIET MOMENT · 竹间</span></div><div className="art-outline"/></div>
+        <div className="hero-art" aria-hidden="true"><div className="art-frame"><div className="art-sun"/><MountainLandscape/><Bamboo className="bamboo"/><div className="art-poem">竹影清浅<br/>心自从容</div><div className="art-stamp">竹<br/>间</div><span className="art-caption">A QUIET MOMENT · 竹间</span></div><div className="art-outline"/></div>
       </section>
       <section className="today-strip" aria-label="今日状态">
         <div className="today-date"><span className="date-number">{dateParts[2]}</span><div><strong>{dateParts[0]} <span>/</span> {dateParts[1]}</strong><small>今日 · 宜静心</small></div></div>
